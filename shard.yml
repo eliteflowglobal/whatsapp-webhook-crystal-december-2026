@@ -1,0 +1,9 @@
+name: whatsapp_webhook
+version: 0.1.0
+
+authors:
+  - Abhay Mishra <eliteflowglobal@gmail.com>
+
+description: Small Crystal helpers for reading WhatsApp webhook payloads
+license: MIT
+crystal: ">= 1.12.0"
